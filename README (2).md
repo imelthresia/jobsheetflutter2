@@ -1,6 +1,6 @@
-Nama: Angga Ahmad
+Nama: imel theresia br sembiring
 
-NIM: 2341760014
+NIM: 2341760046
 
 Kelas: SIB-3F
 
